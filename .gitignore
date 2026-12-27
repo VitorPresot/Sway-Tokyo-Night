@@ -1,0 +1,12 @@
+# Temporary and backup files
+*.bak
+*.bak-*
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo

@@ -1,0 +1,2 @@
+Steam	com.valvesoftware.Steam	1.0.0.87	stable	user
+Telegram	org.telegram.desktop	7.5.4	stable	user

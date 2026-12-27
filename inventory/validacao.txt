@@ -1,0 +1,40 @@
+Auditoria Fedora Sway - 20261226-221527
+========================================
+INCLUÍDO: .config/sway
+INCLUÍDO: .config/waybar
+INCLUÍDO: .config/foot
+INCLUÍDO: .config/rofi
+INCLUÍDO: .config/dunst
+AUSENTE: .config/swaylock
+INCLUÍDO: .config/gtk-3.0
+INCLUÍDO: .config/gtk-4.0
+INCLUÍDO: .local/bin/screenshot-menu
+INCLUÍDO: .local/share/wallpapers/tokyo-night
+AUSENTE: .local/share/themes
+INCLUÍDO: .local/share/icons
+
+[SWAY] Validando configuração completa
+OK: configuração Sway válida
+
+[WAYBAR] Validando JSON
+OK: JSON válido
+
+[CAPTURAS] Validando script
+OK: script sem erros de sintaxe
+OK: script executável
+
+[ATALHO PRINT] Verificando configuração carregada
+
+[GTK] Registrando tema, ícones e cursor
+'Tokyonight-Dark-Compact-Storm'
+'Papirus-Dark'
+'Bibata-Modern-Ice'
+
+[AMBIENTE] Versões instaladas
+sway version 1.12
+Waybar v0.15.0
+foot version: 1.28.0 -pgo +ime +graphemes +toplevel-tag +blur -assertions
+Version: 2.0.0
+
+[BACKUP] Verificação do arquivo
+OK: arquivo compactado íntegro

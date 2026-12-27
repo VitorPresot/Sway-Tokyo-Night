@@ -1,0 +1,175 @@
+/* Tokyo Night Storm — Waybar */
+
+* {
+    font-family: "JetBrains Mono", "Font Awesome 7 Free", "Font Awesome 7 Brands", monospace;
+    font-size: 11px;
+    min-height: 0;
+    border: none;
+    box-shadow: none;
+}
+
+window#waybar {
+    background: transparent;
+    color: #c0caf5;
+}
+
+window#waybar > box {
+    background-color: rgba(26, 27, 38, 0.96);
+    border: 1px solid #292e42;
+    border-radius: 10px;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    padding: 0 7px;
+}
+
+#workspaces button {
+    padding: 0 9px;
+    margin: 5px 2px;
+    color: #565f89;
+    background: transparent;
+    border-radius: 7px;
+}
+
+#workspaces button:hover {
+    color: #c0caf5;
+    background: #24283b;
+}
+
+#workspaces button.focused {
+    color: #1a1b26;
+    background: #7aa2f7;
+}
+
+#workspaces button.urgent {
+    color: #1a1b26;
+    background: #f7768e;
+}
+
+#mode {
+    color: #1a1b26;
+    background: #bb9af7;
+    border-radius: 6px;
+    padding: 0 9px;
+    margin: 5px 3px;
+}
+
+#window {
+    color: #a9b1d6;
+    background: #24283b;
+    border-radius: 6px;
+    padding: 0 12px;
+    margin: 5px 2px;
+}
+
+#idle_inhibitor,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#pulseaudio,
+#network,
+#power-profiles-daemon,
+#language,
+#battery,
+#clock,
+#tray,
+#scratchpad {
+    padding: 0 8px;
+    margin: 5px 1px;
+    border-radius: 6px;
+    background: #24283b;
+}
+
+#idle_inhibitor {
+    color: #bb9af7;
+}
+
+#cpu {
+    color: #7aa2f7;
+}
+
+#memory {
+    color: #bb9af7;
+}
+
+#temperature {
+    color: #e0af68;
+}
+
+#temperature.critical {
+    color: #f7768e;
+}
+
+#backlight {
+    color: #e0af68;
+}
+
+#pulseaudio {
+    color: #7dcfff;
+}
+
+#network {
+    color: #7dcfff;
+}
+
+#power-profiles-daemon {
+    color: #7aa2f7;
+}
+
+#language {
+    color: #bb9af7;
+}
+
+#battery {
+    color: #9ece6a;
+}
+
+#battery.warning {
+    color: #e0af68;
+}
+
+#battery.critical:not(.charging) {
+    color: #f7768e;
+}
+
+#clock {
+    color: #7dcfff;
+    padding: 0 11px;
+}
+
+#tray {
+    padding: 0 9px;
+}
+
+#scratchpad {
+    color: #bb9af7;
+}
+
+#pulseaudio.muted,
+#network.disconnected {
+    color: #f7768e;
+}
+
+tooltip {
+    color: #c0caf5;
+    background: #1a1b26;
+    border: 1px solid #7aa2f7;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: #c0caf5;
+    padding: 4px;
+}
+
+/* Oculta o título quando não há janela ativa neste monitor */
+window#waybar.empty #window {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    opacity: 0;
+}

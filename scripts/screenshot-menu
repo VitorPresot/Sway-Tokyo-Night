@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+
+choice=$(printf '%s\n' \
+    'Tela inteira → Pictures' \
+    'Tela inteira → Área de transferência' \
+    'Selecionar região → Pictures' \
+    'Selecionar região → Área de transferência' |
+    rofi -dmenu -i -p 'Captura de tela')
+
+[[ -n "$choice" ]] || exit 0
+
+geometry=""
+
+case "$choice" in
+    'Selecionar região → Pictures'|'Selecionar região → Área de transferência')
+        geometry=$(slurp) || exit 0
+        [[ -n "$geometry" ]] || exit 0
+        ;;
+esac
+
+pictures_dir=$(xdg-user-dir PICTURES 2>/dev/null)
+[[ -n "$pictures_dir" ]] || pictures_dir="$HOME/Pictures"
+
+case "$choice" in
+    'Tela inteira → Pictures'|'Selecionar região → Pictures')
+        mkdir -p "$pictures_dir/Screenshots"
+        file="$pictures_dir/Screenshots/Print_$(date +%Y%m%d_%H%M%S).png"
+
+        if [[ -n "$geometry" ]]; then
+            grim -g "$geometry" "$file"
+        else
+            grim "$file"
+        fi
+
+        notify-send "Captura salva" "$file" 2>/dev/null || true
+        ;;
+    'Tela inteira → Área de transferência'|'Selecionar região → Área de transferência')
+        if [[ -n "$geometry" ]]; then
+            grim -g "$geometry" - | wl-copy --type image/png
+        else
+            grim - | wl-copy --type image/png
+        fi
+
+        notify-send "Captura copiada" "Imagem na área de transferência." 2>/dev/null || true
+        ;;
+esac

@@ -1,0 +1,94 @@
+configuration {
+  modi: "drun,run,window";
+  show-icons: true;
+  font: "JetBrains Mono 10";
+  terminal: "foot";
+  drun-display-format: "{name}";
+  display-drun: "APLICATIVOS";
+  display-run: "EXECUTAR";
+  display-window: "JANELAS";
+  matching: "fuzzy";
+  sort: true;
+  hover-select: false;
+}
+
+* {
+  bg: #1a1b26;
+  panel: #24283b;
+  fg: #c0caf5;
+  muted: #565f89;
+  blue: #7aa2f7;
+  cyan: #7dcfff;
+  purple: #bb9af7;
+  selected: #283457;
+  background-color: @bg;
+  text-color: @fg;
+}
+
+window {
+  width: 42%;
+  border: 2px;
+  border-color: @blue;
+  border-radius: 12px;
+  padding: 18px;
+  background-color: @bg;
+}
+
+mainbox {
+  children: [ inputbar, message, listview ];
+  spacing: 12px;
+  background-color: @bg;
+}
+
+inputbar {
+  children: [ prompt, entry ];
+  spacing: 10px;
+  padding: 11px;
+  border-radius: 8px;
+  background-color: @panel;
+}
+
+prompt {
+  text-color: @cyan;
+}
+
+entry {
+  text-color: @fg;
+  placeholder-text: "Buscar aplicativos...";
+}
+
+message {
+  padding: 6px;
+  border-radius: 7px;
+  background-color: @panel;
+}
+
+listview {
+  columns: 1;
+  lines: 8;
+  fixed-height: true;
+  spacing: 5px;
+  scrollbar: false;
+  background-color: @bg;
+}
+
+element {
+  padding: 8px;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+element selected {
+  background-color: @selected;
+  text-color: @cyan;
+}
+
+element-icon {
+  size: 24px;
+  margin: 0 10px 0 2px;
+}
+
+element-text {
+  text-color: inherit;
+  vertical-align: 0.5;
+}

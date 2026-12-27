@@ -1,0 +1,13 @@
+Inventário do Fedora Sway
+sáb 26 dez 2026 22:17:53 -03
+
+Tema GTK:
+'Tokyonight-Dark-Compact-Storm'
+Ícones:
+'Papirus-Dark'
+Cursor:
+'Bibata-Modern-Ice'
+
+sway version 1.12
+Waybar v0.15.0
+Version: 2.0.0
