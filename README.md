@@ -1,4 +1,4 @@
-# Sway Tokyo Night 🌃
+# Sway Tokyo Night 
 
 Uma configuração personalizada do Fedora Sway baseada na paleta Tokyo Night Storm.
 
